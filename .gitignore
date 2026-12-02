@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Fichiers générés par l'application
+chatbot/uploaded_courses/
+chatbot/.flask_session/
+*.pkl
+*.faiss
+
+# Système / éditeur
+.DS_Store
+.vscode/
+.idea/
+
+# Documents pédagogiques de tiers (droits d'auteur) : voir chatbot/doc_rag/README.md
+chatbot/doc_rag/*.pdf
+chatbot/doc_rag/*.txt
